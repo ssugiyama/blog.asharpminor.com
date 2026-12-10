@@ -4,9 +4,9 @@ date = 2026-12-05T23:21:02+09:00
 type = "post"
 author = "sugi"
 tags = ["shiroyagi"]
-image = "https://blog.asharpminor.com/images/play/2026/shitsumonsuruonnna.jpg"
+image = "https://blog.asharpminor.com/images/play/2026/shitsumonsuruonna.jpg"
 +++
-<figure class="alignleft"><img src="/images/play/2026/shitsumonsuruonnna.jpg" alt="質問する女" style="width: 300px !important;"></figure>
+<figure class="alignleft"><img src="/images/play/2026/shitsumonsuruonna.jpg" alt="質問する女" style="width: 300px !important;"></figure>
 
 過去作にもあったが、公園のベンチが舞台。開かれた場所でまったく無関係だった人々が交流する展開だ。
 
