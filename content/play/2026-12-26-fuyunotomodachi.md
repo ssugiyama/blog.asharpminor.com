@@ -5,7 +5,6 @@ type = "post"
 author = "sugi"
 tags = ["kasagiizumi"]
 image = "https://blog.asharpminor.com/images/play/2026/fuyunotomodachi.jpg"
-draft = 1
 +++
 <figure class="alignleft"><img src="/images/play/2026/suyunotomodachi.jpg" alt="冬の友達" style="width: 300px !important;"></figure>
 
