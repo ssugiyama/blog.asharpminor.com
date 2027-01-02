@@ -6,7 +6,7 @@ author = "sugi"
 tags = ["kasagiizumi"]
 image = "https://blog.asharpminor.com/images/play/2026/fuyunotomodachi.jpg"
 +++
-<figure class="alignleft"><img src="/images/play/2026/suyunotomodachi.jpg" alt="冬の友達" style="width: 300px !important;"></figure>
+<figure class="alignleft"><img src="/images/play/2026/fuyunotomodachi.jpg" alt="冬の友達" style="width: 300px !important;"></figure>
 
 17歳に戻りたいかと聞かれれば、個人的には、もう一度繰り返すのは願い下げだが、この作品の中では、17歳と50歳が光と影のように対比されている。高校の演劇部の部室で期待感に溢れて語り合った17歳と、少しずつ可能性と希望が失われて、静かな諦めが基調の感情になってしまった50歳の対比だ。
 
